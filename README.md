@@ -9,10 +9,6 @@ npm install
 npm run dev
 ```
 
-## Build
+## Deploy
 
-```
-npm run build
-```
-
-Deployed via GitHub Pages, serving the repository root directly.
+Pushing to `main` publishes the site: GitHub Pages serves the repository root as committed.
